@@ -1,0 +1,598 @@
+/* Razorpay Demo Payment Page Styles */
+.fake-razorpay-bg {
+  background: #5a5a5a99;
+  min-height: 100vh;
+  padding: 0;
+}
+
+.fake-razorpay-header {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  color: #444;
+  padding: 24px 16px 0;
+}
+
+.fake-razorpay-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.fake-razorpay-container {
+  display: flex;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 2px 24px #0002;
+  max-width: 900px;
+  width: 100%;
+  flex-direction: column;
+}
+
+.fake-razorpay-left {
+  background: linear-gradient(135deg,#1a4fd7 60%,#1a4fd7 100%);
+  color: #fff;
+  border-radius: 20px 20px 0 0;
+  width: 100%;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.fake-razorpay-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 28px;
+  background: #fff2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.fake-razorpay-name {
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.fake-razorpay-summary {
+  background: #fff;
+  color: #222;
+  border-radius: 12px;
+  padding: 12px 0;
+  width: 100%;
+  font-weight: 600;
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.fee-note {
+  font-size: 14px;
+  color: #888;
+}
+
+.fake-razorpay-info {
+  background: #fff;
+  color: #222;
+  border-radius: 8px;
+  padding: 8px 0;
+  width: 100%;
+  font-weight: 500;
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.fake-razorpay-offers {
+  background: #e6f7ff;
+  color: #222;
+  border-radius: 8px;
+  padding: 8px 0;
+  width: 100%;
+  font-weight: 500;
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.fake-razorpay-secured {
+  margin-top: auto;
+  font-size: 13px;
+  opacity: 0.8;
+  text-align: center;
+}
+
+.icon-inline {
+  vertical-align: middle;
+  width: fit-content;
+  height: 16px;
+}
+
+.fake-razorpay-right {
+  flex: 1;
+  padding: 24px 20px;
+  border-radius: 0 0 20px 20px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.fake-razorpay-title {
+  font-weight: 600;
+  font-size: 20px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.fake-razorpay-options {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.fake-razorpay-option {
+  cursor: pointer;
+  background: #f5f5f5;
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  box-shadow: none;
+  border: 2px solid #f5f5f5;
+  flex: 1;
+  min-width: 100px;
+  justify-content: center;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.fake-razorpay-option.selected {
+  background: #e6f7ff;
+  box-shadow: 0 2px 8px #1a4fd733;
+  border: 2px solid #1a4fd7;
+}
+
+.fake-razorpay-option img {
+  width: 24px;
+  margin-right: 8px;
+}
+
+.fake-razorpay-option-label {
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.fake-razorpay-offer-text {
+  margin-left: 6px;
+  color: #1a4fd7;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.fake-razorpay-form {
+  margin-top: 18px;
+}
+
+.section-subtitle {
+  font-weight: 500;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.inline-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.fake-razorpay-input,
+.fake-razorpay-select {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+.no-mb {
+  margin-bottom: 0 !important;
+}
+
+.flex-1 {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.small-label {
+  font-size: 13px;
+}
+
+.mb-8 {
+  margin-bottom: 8px;
+}
+
+.fake-razorpay-btn {
+  width: 100%;
+  background: #1a4fd7;
+  color: #fff;
+  font-weight: 600;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.fake-razorpay-btn:disabled {
+  background: #888;
+  cursor: not-allowed;
+}
+
+.fake-razorpay-btn:not(:disabled):hover {
+  background: #153cb0;
+}
+
+.error-text {
+  color: red;
+  font-size: 13px;
+  margin: 4px 0 8px;
+}
+
+.error-text.tight {
+  margin-top: -6px;
+}
+
+.mt-4 {
+  margin-top: 4px;
+}
+
+.fake-razorpay-qr {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+}
+
+.fake-razorpay-qr img {
+  margin-top: 8px;
+}
+
+.qr-wrapper {
+  position: relative;
+  display: inline-block;
+  margin: 20px auto;
+  max-width: 100%;
+}
+
+.qr-code {
+  display: block;
+  transition: filter 0.3s ease;
+  max-width: 100%;
+  height: auto;
+}
+
+.qr-code.blurred {
+  filter: blur(8px);
+}
+
+.qr-code.visible {
+  filter: none;
+}
+
+.show-qr-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 10px 20px;
+  background-color: #fff;
+  border: 2px solid #3395ff;
+  border-radius: 6px;
+  color: #3395ff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.show-qr-btn:hover {
+  background-color: #3395ff;
+  color: #fff;
+}
+
+.quick-upi-container {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.quick-upi-btn {
+  padding: 6px 10px;
+  border: 1px solid #d0d7de;
+  border-radius: 16px;
+  background: #f6f8fa;
+  cursor: pointer;
+  font-size: 12px;
+  color: #24292f;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.quick-upi-btn:hover {
+  background: #e1e7ec;
+}
+
+.wallet-phone-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.phone-country {
+  font-weight: 500;
+  margin-right: 4px;
+  white-space: nowrap;
+}
+
+.fake-razorpay-footer {
+  text-align: center;
+  background: #444;
+  color: #fff;
+  padding: 8px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Session Timer block */
+.fake-razorpay-timer {
+  background: #fff;
+  color: #222;
+  border-radius: 12px;
+  padding: 10px 0;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.fake-razorpay-timer .label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.fake-razorpay-timer .digits {
+  font-weight: 1000;
+  font-size: 40px;
+  letter-spacing: 1px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Mobile Responsive Styles */
+@media (min-width: 768px) {
+  .fake-razorpay-container {
+    flex-direction: row;
+  }
+  
+  .fake-razorpay-left {
+    border-radius: 20px 0 0 20px;
+    width: 320px;
+    padding: 32px;
+  }
+  
+  .fake-razorpay-right {
+    border-radius: 0 20px 20px 0;
+    padding: 32px;
+  }
+  
+  .fake-razorpay-options {
+    flex-wrap: nowrap;
+    gap: 18px;
+  }
+  
+  .fake-razorpay-option {
+    flex: none;
+    min-width: auto;
+    padding: 10px 18px;
+  }
+  
+  .fake-razorpay-option img {
+    width: 28px;
+    margin-right: 10px;
+  }
+  
+  .fake-razorpay-option-label {
+    font-size: 16px;
+  }
+  
+  .fake-razorpay-offer-text {
+    font-size: 13px;
+    margin-left: 8px;
+  }
+  
+  .inline-group {
+    flex-wrap: nowrap;
+  }
+  
+  .wallet-phone-row {
+    flex-wrap: nowrap;
+    gap: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .fake-razorpay-header {
+    font-size: 24px;
+    padding: 16px 12px 0;
+  }
+  
+  .fake-razorpay-main {
+    padding: 12px;
+    min-height: 70vh;
+  }
+  
+  .fake-razorpay-left {
+    padding: 20px 16px;
+    border-radius: 16px 16px 0 0;
+  }
+  
+  .fake-razorpay-right {
+    padding: 20px 16px;
+    border-radius: 0 0 16px 16px;
+  }
+  
+  .fake-razorpay-avatar {
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+  }
+  
+  .fake-razorpay-name {
+    font-size: 18px;
+  }
+  
+  .fake-razorpay-summary {
+    font-size: 20px;
+    padding: 10px 0;
+  }
+  
+  .fake-razorpay-info,
+  .fake-razorpay-offers {
+    font-size: 14px;
+  }
+  
+  .fake-razorpay-title {
+    font-size: 18px;
+  }
+  
+  .fake-razorpay-options {
+    gap: 8px;
+  }
+  
+  .fake-razorpay-option {
+    padding: 8px 12px;
+    min-width: 80px;
+  }
+  
+  .fake-razorpay-option img {
+    width: 20px;
+    margin-right: 6px;
+  }
+  
+  .fake-razorpay-option-label {
+    font-size: 12px;
+  }
+  
+  .fake-razorpay-offer-text {
+    font-size: 10px;
+    margin-left: 4px;
+  }
+  
+  .fake-razorpay-input,
+  .fake-razorpay-select {
+    padding: 10px;
+    font-size: 14px;
+  }
+  
+  .fake-razorpay-btn {
+    font-size: 16px;
+    padding: 10px;
+  }
+  
+  .fake-razorpay-timer .digits {
+    font-size: 32px;
+  }
+  
+  .qr-wrapper {
+    margin: 16px auto;
+  }
+  
+  .show-qr-btn {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+  
+  .quick-upi-container {
+    gap: 6px;
+  }
+  
+  .quick-upi-btn {
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+  
+  .fake-razorpay-footer {
+    font-size: 14px;
+    padding: 6px 0;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 360px) {
+  .fake-razorpay-header {
+    font-size: 20px;
+  }
+  
+  .fake-razorpay-option {
+    padding: 6px 8px;
+    min-width: 70px;
+  }
+  
+  .fake-razorpay-option-label {
+    font-size: 11px;
+  }
+  
+  .fake-razorpay-offer-text {
+    display: none; /* Hide offer text on very small screens */
+  }
+  
+  .fake-razorpay-timer .digits {
+    font-size: 28px;
+  }
+}
+
+/* Touch device improvements */
+@media (hover: none) and (pointer: coarse) {
+  .fake-razorpay-option {
+    min-height: 44px; /* Better touch target */
+  }
+  
+  .fake-razorpay-btn,
+  .quick-upi-btn,
+  .show-qr-btn {
+    min-height: 44px; /* Better touch target */
+  }
+  
+  .fake-razorpay-input,
+  .fake-razorpay-select {
+    min-height: 44px; /* Better touch target */
+  }
+}
+
+/* High DPI screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .fake-razorpay-container {
+    box-shadow: 0 1px 12px #0002;
+  }
+}

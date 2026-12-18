@@ -1,0 +1,166 @@
+/* APMap component styles */
+.apmap-container {
+  position: relative;
+  height: 100%;
+}
+
+/* Map container sizing (replaces inline style on MapContainer) */
+.apmap-map {
+  height: 100%;
+  width: 100%;
+}
+
+.apmap-controls {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.apmap-control-btn {
+  border-radius: 6px !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2) !important;
+}
+
+.apmap-popup-content {
+  text-align: center;
+  min-width: 120px;
+}
+
+.apmap-popup-title {
+  margin: 0 0 8px 0;
+  color: #ff4d4f;
+  font-weight: 600;
+}
+
+/* Meta row inside popup (replaces inline marginTop and fontSize) */
+.apmap-popup-meta {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.apmap-popup-actions {
+  margin-top: 8px;
+}
+
+.apmap-focus-btn {
+  margin-top: 8px;
+}
+
+.city-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate(-12px, -24px);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+}
+
+.city-icon svg {
+  display: block;
+  transition: all 0.2s ease;
+}
+
+.city-icon--selected {
+  transform: translate(-14px, -28px) scale(1.15);
+}
+
+.city-icon--selected svg {
+  filter: drop-shadow(0 3px 6px rgba(255,0,0,0.4));
+}
+
+/* Hover effect for city markers (moved from inline <style>) */
+.custom-city-icon:hover .city-icon {
+  transform: translate(-12px, -24px) scale(1.15);
+}
+
+.custom-city-icon:hover .city-icon--selected {
+  transform: translate(-14px, -28px) scale(1.25);
+}
+
+.user-location-dot {
+  background: #1890ff;
+  border: 3px solid white;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  animation: apmap-pulse 1.5s infinite;
+}
+
+@keyframes apmap-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(24, 144, 255, 0.7); }
+  70% { box-shadow: 0 0 0 10px rgba(24, 144, 255, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(24, 144, 255, 0); }
+}
+
+.selection-marker-dot {
+  background: #ff4d4f;
+  border: 3px solid white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.leaflet-popup-content {
+  margin: 12px 16px;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* D-pad style nudge controls overlay (top-right corner) */
+.apmap-nudge-controls {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1100;
+  background: transparent;
+  border-radius: 10px;
+  box-shadow: none;
+  padding: 0;
+}
+
+.apmap-nudge-grid {
+  display: grid;
+  grid-template-columns: 36px 36px 36px;
+  grid-template-rows: 36px 36px 36px;
+  gap: 6px;
+}
+
+.apmap-nudge-btn {
+  width: 36px !important;
+  height: 36px !important;
+  padding: 0 !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(0,0,0,0.1) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15) !important;
+}
+
+.apmap-nudge-hint {
+  margin-top: 6px;
+  text-align: center;
+  font-size: 12px;
+  color: #333;
+  text-shadow: 0 1px 2px rgba(255,255,255,0.6);
+}
+
+.apmap-fit-floating {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 1100;
+}
+
+.apmap-fit-btn {
+  border-radius: 8px !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15) !important;
+}

@@ -1,0 +1,142 @@
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.spinner-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Enhanced Border Spinner */
+.spinner-border.enhanced {
+  border-style: solid;
+  border-radius: 50%;
+  animation: enhanced-spin 0.75s linear infinite;
+  border-top-color: transparent !important;
+}
+
+@keyframes enhanced-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Dots Spinner */
+.dots-spinner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 3rem;
+  padding: 0 0.5rem;
+}
+
+.dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  animation: dots-bounce 1.4s ease-in-out infinite both;
+}
+
+.dot:nth-child(1) { animation-delay: -0.32s; }
+.dot:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes dots-bounce {
+  0%, 80%, 100% {
+    transform: scale(0.8);
+    opacity: 0.5;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Pulse Spinner */
+.pulse-spinner {
+  border-radius: 50%;
+  animation: pulse 1.2s ease-in-out infinite;
+  opacity: 0.7;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.8);
+    opacity: 0.7;
+  }
+}
+
+/* Gradient Spinner */
+.gradient-spinner {
+  border-radius: 50%;
+  animation: gradient-spin 1.2s linear infinite;
+}
+
+@keyframes gradient-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Fade in animation */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Text styling */
+.spinner-text {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .spinner-container {
+    padding: 1rem;
+  }
+  
+  .spinner-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .spinner-text {
+    margin-left: 0 !important;
+    margin-top: 0.75rem;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .spinner-border.enhanced,
+  .dots-spinner .dot,
+  .pulse-spinner,
+  .gradient-spinner {
+    animation-duration: 2s;
+  }
+  
+  .pulse-spinner {
+    animation-name: pulse-reduced;
+  }
+}
+
+@keyframes pulse-reduced {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}

@@ -1,0 +1,13 @@
+.fund-donate-page {
+  padding: 24px 12px 120px; /* leave space for floating button */
+}
+.fd-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+.breakdown {
+  font-size: 15px;
+  color: #444;
+}

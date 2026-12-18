@@ -1,0 +1,654 @@
+/* HomePage.css */
+body {
+  background-color: lightblue;
+}
+
+.homepage-container {
+  padding: 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Map Window Styles */
+.map-window {
+  position: fixed;
+  z-index: 1000;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  border: 2px solid #1890ff;
+  overflow: hidden;
+  background: white;
+}
+
+.map-window-header {
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: grab;
+
+}
+
+.map-window-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+/* Round button style */
+.round-button {
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.map-window-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.map-control-button {
+  color: white;
+}
+
+.map-window-content {
+  padding: 16px;
+  height: calc(100% - 49px);
+  display: flex;
+  flex-direction: column;
+  background: white;
+}
+
+.radius-controls {
+  margin-bottom: 12px;
+  flex-shrink: 0;
+}
+
+.radius-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.radius-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #1890ff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.radius-value {
+  font-weight: 600;
+  color: #1890ff;
+  background: #f0f8ff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.radius-slider {
+  margin-bottom: 8px;
+}
+
+.radius-buttons {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.radius-button {
+  border-radius: 12px;
+  font-size: 11px;
+  height: 24px;
+  padding: 0 8px;
+}
+
+.map-container {
+  flex: 1;
+  min-height: 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.map-alert-container {
+  margin-top: 12px;
+  flex-shrink: 0;
+}
+
+.map-alert {
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.alert-close-button {
+  color: inherit;
+}
+
+.map-toggle-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Hero Section */
+.homepage-hero {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.homepage-hero-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.home-typing-subtitle {
+  font-size: 1.5rem;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.home-typing-subtitle--lead {
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+.home-typing-subtitle--small {
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+/* Filters Card */
+.filters-card {
+  margin-bottom: 24px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border: none;
+}
+
+.search-input {
+  width: 100%;
+}
+
+.city-select, .sort-select {
+  width: 100%;
+}
+
+.sort-order-button {
+  width: 100%;
+}
+
+.filter-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.reset-button {
+  flex-shrink: 0;
+}
+
+.ngo-count-badge .ant-badge-count {
+  background-color: #52c41a;
+}
+
+.ngo-count-text {
+  color: #666;
+  font-size: 14px;
+  white-space: nowrap;
+  padding: 8px;
+}
+
+.active-filters {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.filters-list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filters-label {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+.filter-tag {
+  border-radius: 12px;
+  padding: 2px 8px;
+}
+
+/* NGOs Card */
+.ngos-card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border: none;
+}
+
+.ngos-card-header {
+  padding: 20px;
+  border-bottom: 1px solid #f0f0f0;
+  background: linear-gradient(135deg, #52c41a 0%, #1890ff 100%);
+  color: white;
+}
+
+.ngos-header-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ngos-header-icon {
+  font-size: 24px;
+}
+
+.ngos-header-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.ngos-header-subtitle {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+.ngos-card-content {
+  padding: 20px;
+}
+
+.skeleton-row, .ngos-row {
+  margin: 0;
+}
+
+.ngo-col {
+  padding: 8px;
+}
+
+/* NGO Card Styles */
+.ngo-card {
+  border-radius: 15px;
+  height: 280px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #e8e8e8;
+  overflow: hidden;
+  margin: 0;
+  position: relative;
+}
+
+/* allow inner content to scroll if header/content grows */
+.ngo-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* Ensure AntD card body uses flex so header/footer stay fixed and only the middle scrolls */
+.ngo-card > .ant-card-body {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.ngo-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+.own-ngo-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: linear-gradient(135deg, #52c41a 0%, #73d13d 100%);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 600;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ngo-card-header {
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+.ngo-title-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.ngo-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  word-break: break-word;
+  line-height: 1.3;
+  flex: 1;
+  margin-right: 8px;
+  color: #1890ff;
+}
+
+.ngo-title.own-ngo {
+  color: #52c41a;
+}
+
+.rating-badge {
+  display: flex;
+  align-items: center;
+  background: #fffbe6;
+  padding: 4px 8px;
+  border-radius: 12px;
+  border: 1px solid #ffe58f;
+  flex-shrink: 0;
+}
+
+.rating-and-directions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.rating-icon {
+  color: #faad14;
+  margin-right: 4px;
+}
+
+.rating-text {
+  color: #faad14;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.ngo-rating {
+  font-size: 14px;
+}
+
+/* Star Rating Styles - Make stars filled solid like emoji ⭐ */
+.ngo-rating .ant-rate-star {
+  color: #e0e0e0; /* Default empty star color */
+}
+
+/* Use filled star icon and color */
+.ngo-rating .ant-rate-star-full svg,
+.ngo-rating .ant-rate-star-half .ant-rate-star-first svg {
+  color: #FF9800; /* Orange-gold color like the image */
+  fill: #FF9800; /* Ensure stars are filled */
+}
+
+.ngo-rating .ant-rate-star-half .ant-rate-star-second svg {
+  color: #e0e0e0; /* Empty part of half star */
+  fill: #e0e0e0;
+}
+
+/* Make stars slightly larger */
+.ngo-rating .anticon {
+  font-size: 16px;
+}
+
+.ngo-card-content {
+  margin-bottom: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* make card content scrollable when needed */
+.ngo-card-content {
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow: auto;
+}
+
+/* Prevent inner info blocks from creating their own scrollbars */
+.ngo-info-item,
+.info-content {
+  min-height: 0;
+  overflow: visible !important;
+}
+
+.ngo-info-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.info-icon {
+  color: #722ed1;
+  margin-right: 12px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.info-content {
+  flex: 1;
+}
+
+.info-label {
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.info-value {
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+.ngo-card-footer {
+  text-align: center;
+  margin-top: auto;
+  border-top: 2px solid #f0f0f0;
+  padding-top: 16px;
+  flex-shrink: 0;
+}
+
+.ngo-footer-note {
+  color: #888;
+  font-weight: 600;
+}
+
+.ngo-footer-cta {
+  color: #1890ff;
+  font-weight: 700;
+}
+
+.donate-button {
+  border-radius: 20px;
+  font-weight: 600;
+  height: 40px;
+  padding: 0 24px;
+  transition: all 0.3s ease;
+}
+
+.donate-button:not(.disabled):hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.4);
+}
+
+.donate-button.disabled {
+  background-color: #f5f5f5;
+  border-color: #d9d9d9;
+  color: rgba(0, 0, 0, 0.25);
+  cursor: not-allowed;
+}
+
+/* Directions Button */
+.directions-button {
+  border-radius: 20px;
+  font-weight: 600;
+  height: auto;
+  padding: 6px 10px;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #722ed1 0%, #9254de 100%);
+  border: none;
+  box-shadow: 0 2px 8px rgba(114, 46, 209, 0.2);
+  width: auto;
+  font-size: 11px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  line-height: 1.2;
+}
+
+.directions-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(114, 46, 209, 0.4);
+  background: linear-gradient(135deg, #9254de 0%, #722ed1 100%);
+}
+
+.directions-button:active {
+  transform: scale(0.98);
+}
+
+.directions-button .anticon {
+  font-size: 16px;
+}
+
+/* Error and Loading States */
+.error-container, .no-results {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.error-icon, .no-results-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.error-title, .no-results-title {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.error-message, .no-results-message {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.reset-filters-button {
+  border-radius: 20px;
+  padding: 0 32px;
+  height: 40px;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .homepage-container {
+    padding: 10px;
+  }
+
+  .homepage-hero-title {
+    font-size: 2rem;
+  }
+
+  .home-typing-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .home-typing-subtitle--lead {
+    font-size: 1.4rem;
+  }
+
+  .home-typing-subtitle--small {
+    font-size: 1rem;
+  }
+
+  .map-window {
+    width: 90vw !important;
+    height: 60vh !important;
+    left: 5vw !important;
+    top: 20vh !important;
+    transform: none !important;
+  }
+
+  .filter-controls {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .ngo-card {
+    height: 260px;
+  }
+
+  .ngo-title {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .homepage-hero-title {
+    font-size: 1.5rem;
+  }
+
+  .home-typing-subtitle {
+    font-size: 1rem;
+  }
+
+  .home-typing-subtitle--lead {
+    font-size: 1.2rem;
+  }
+
+  .home-typing-subtitle--small {
+    font-size: 0.9rem;
+  }
+
+  .filters-list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ngo-card {
+    height: 240px;
+  }
+}

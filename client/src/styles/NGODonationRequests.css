@@ -1,0 +1,117 @@
+/* Donor Details */
+.donor-details-name {
+	font-weight: bold;
+	font-size: 14px;
+}
+.donor-details-phone {
+	font-size: 12px;
+	color: #666;
+	margin-top: 4px;
+}
+.donor-details-email {
+	font-size: 12px;
+	color: #666;
+}
+
+/* Food Details */
+.food-details-type {
+	margin-bottom: 4px;
+}
+.food-details-meals {
+	font-size: 12px;
+	color: #666;
+}
+.food-details-breakdown {
+	font-size: 11px;
+	color: #999;
+}
+
+/* Pickup Details */
+.pickup-details-date {
+	font-weight: 500;
+}
+.pickup-details-time {
+	font-size: 12px;
+	color: #666;
+}
+.pickup-details-city {
+	font-size: 11px;
+	color: #999;
+	margin-top: 2px;
+}
+
+/* Complete Confirmation Modal Reward Box */
+.complete-confirmation-reward-box {
+	background: #f6ffed;
+	border: 1px solid #b7eb8f;
+	padding: 12px;
+	border-radius: 6px;
+	margin-top: 12px;
+}
+.complete-confirmation-reward-text {
+	margin: 0;
+	font-weight: bold;
+	color: #52c41a;
+}
+
+/* Reject Modal */
+.reject-modal-header {
+	margin-bottom: 16px;
+}
+.reject-modal-label {
+	margin-bottom: 8px;
+	font-weight: 500;
+}
+.reject-modal-common-reasons {
+	margin-top: 16px;
+	font-size: 12px;
+	color: #666;
+}
+.reject-modal-common-reasons ul {
+	padding-left: 16px;
+	margin: 0;
+}
+.ngo-donation-requests-container {
+	padding: 20px;
+	max-width: 1400px;
+	margin: 0 auto;
+}
+.ngo-donation-requests-header {
+	margin-bottom: 24px;
+}
+.ngo-donation-requests-title {
+	margin-bottom: 8px;
+	color: #1890ff;
+}
+.ngo-donation-requests-subtitle {
+	color: #666;
+	font-size: 16px;
+}
+.ngo-donation-requests-stats-row {
+	margin-bottom: 24px;
+}
+.ngo-donation-requests-filter-card {
+	margin-bottom: 24px;
+}
+.ngo-donation-requests-filter-label {
+	margin-bottom: 4px;
+	font-weight: 500;
+}
+.ngo-donation-requests-filter-select {
+	width: 100%;
+}
+.ngo-donation-requests-loading {
+	text-align: center;
+	padding: 50px;
+}
+.ngo-donation-requests-loading-text {
+	margin-top: 16px;
+}
+.ngo-donation-requests-empty-title {
+	margin-bottom: 16px;
+	font-size: 16px;
+}
+.ngo-donation-requests-empty-subtitle {
+	color: #666;
+	margin-bottom: 24px;
+}

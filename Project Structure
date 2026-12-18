@@ -1,0 +1,165 @@
+MEAL BRIDGE/
+├── client/ (React Frontend)
+│   ├── build/ (Production Build)
+│   │   ├── static/
+│   │   │   └── js/
+│   │   ├── asset-manifest.json
+│   │   ├── favicon.ico
+│   │   ├── index.html
+│   │   ├── logo192.png
+│   │   ├── logo512.png
+│   │   ├── manifest.json
+│   │   └── robots.txt
+│   ├── public/ (Static Files)
+│   │   ├── favicon.ico
+│   │   ├── index.html
+│   │   ├── logo192.png
+│   │   ├── logo512.png
+│   │   ├── manifest.json
+│   │   └── robots.txt
+│   ├── src/
+│   │   ├── assets/
+│   │   │   ├── company-logo/
+│   │   │   │   ├── amazon.png
+│   │   │   │   ├── flipkart.png
+│   │   │   │   ├── lenskart.png
+│   │   │   │   ├── myntra.png
+│   │   │   │   ├── swiggy.png
+│   │   │   │   └── zomato.png
+│   │   │   └── razorpay-icons/
+│   │   │       └── logo.jpeg
+│   │   ├── components/
+│   │   │   ├── APMap.jsx
+│   │   │   ├── BlockedUserLayout.jsx
+│   │   │   ├── DonateNow.jsx
+│   │   │   ├── FloatingDonate.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Layout.jsx
+│   │   │   ├── ProtectedRoute.jsx
+│   │   │   ├── PublicRoute.jsx
+│   │   │   ├── Spinner.jsx
+│   │   │   └── TextType.jsx
+│   │   ├── Data/
+│   │   │   ├── cityLocations.jsx
+│   │   │   └── data.jsx
+│   │   ├── pages/
+│   │   │   ├── admin/
+│   │   │   │   ├── AdminDashboard.jsx
+│   │   │   │   ├── Donations.jsx
+│   │   │   │   ├── NGORequests.jsx
+│   │   │   │   ├── RewardsAdmin.jsx
+│   │   │   │   └── Users.jsx
+│   │   │   ├── NGO/
+│   │   │   │   ├── NGOChatPage.jsx
+│   │   │   │   ├── NGODashboard.jsx
+│   │   │   │   ├── NGODonationRequests.jsx
+│   │   │   │   ├── NGOProfile.jsx
+│   │   │   │   └── About.jsx
+│   │   │   ├── ApplyNGO.jsx
+│   │   │   ├── ChatPage.jsx
+│   │   │   ├── FakeRazorpay.jsx
+│   │   │   ├── ForgotPassword.jsx
+│   │   │   ├── FundDonation.jsx
+│   │   │   ├── HomePage.jsx
+│   │   │   ├── Login.jsx
+│   │   │   ├── MyDonations.jsx
+│   │   │   ├── NotificationsPage.jsx
+│   │   │   ├── PaymentPage.jsx
+│   │   │   ├── Register.jsx
+│   │   │   └── Rewards.jsx
+│   │   ├── redux/
+│   │   │   ├── features/
+│   │   │   │   ├── alertSlice.jsx
+│   │   │   │   └── userSlice.jsx
+│   │   │   └── store.jsx
+│   │   ├── styles/
+│   │   │   ├── About.css
+│   │   │   ├── AdminDashboard.css
+│   │   │   ├── AdminDonations.css
+│   │   │   ├── AdminNGORequests.css
+│   │   │   ├── AdminUsers.css
+│   │   │   ├── APMap.css
+│   │   │   ├── ApplyNGO.css
+│   │   │   ├── BlockedUserLayout.css
+│   │   │   ├── ChatPage.css
+│   │   │   ├── DonateNow.css
+│   │   │   ├── FakeRazorpay.css
+│   │   │   ├── FloatingDonate.css
+│   │   │   ├── Footer.css
+│   │   │   ├── ForgotPassword.css
+│   │   │   ├── FundDonation.css
+│   │   │   ├── HomePage.css
+│   │   │   ├── LayoutStyles.css
+│   │   │   ├── Login.css
+│   │   │   ├── MyDonations.css
+│   │   │   ├── NGOChat.css
+│   │   │   ├── NGODashboard.css
+│   │   │   ├── NGODonationRequests.css
+│   │   │   ├── NGOProfile.css
+│   │   │   ├── NotificationsPage.css
+│   │   │   ├── ProfilePage.css
+│   │   │   ├── Register.css
+│   │   │   ├── RegisterStyles.css
+│   │   │   ├── Rewards.css
+│   │   │   ├── RewardsAdmin.css
+│   │   │   ├── Spinner.css
+│   │   │   └── TextType.css
+│   │   ├── utils/
+│   │   │   └── axiosInterceptor.js
+│   │   ├── App.css
+│   │   ├── App.js
+│   │   ├── App.test.js
+│   │   ├── index.css
+│   │   ├── index.js
+│   │   ├── reportWebVitals.js
+│   │   └── setupTests.js
+│   ├── .eslintrc.json
+│   ├── .gitignore
+│   ├── package-lock.json
+│   ├── package.json
+│   └── README.md
+├── config/
+│   └── db.js
+├── controllers/
+│   ├── adminCtrl.js
+│   ├── chatCtrl.js
+│   ├── foodDonationCtrl.js
+│   ├── fundCtrl.js
+│   ├── ngoCtrl.js
+│   ├── rewardCtrl.js
+│   └── userCtrl.js
+├── data/
+│   └── cities.js
+├── middlewares/
+│   ├── adminMiddleware.js
+│   ├── authMiddleware.js
+│   └── ngoMiddleware.js
+├── models/
+│   ├── chatModel.js
+│   ├── foodDonationModel.js
+│   ├── fundDonationModel.js
+│   ├── ngoModel.js
+│   ├── rewardCatalogModel.js
+│   ├── rewardHistoryModel.js
+│   ├── rewardModel.js
+│   └── userModels.js
+├── routes/
+│   ├── adminRoutes.js
+│   ├── chatRoutes.js
+│   ├── foodDonationRoutes.js
+│   ├── fundRoutes.js
+│   ├── ngoRoutes.js
+│   ├── rewardRoutes.js
+│   └── userRoutes.js
+├── utils/
+│   └── socket.js
+├── public/images/company-logo/
+│   ├── 1761290058985-616925193.png
+│   ├── 1761373126080-430895264.jpg
+│   ├── 1761582425686-967341170.jpg
+│   ├── 1761897749242-929457098.png
+│   └── 1762059842035-963546815.png
+├── .env
+├── package-lock.json
+├── package.json
+└── server.js

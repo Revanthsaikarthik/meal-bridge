@@ -1,0 +1,485 @@
+/* NGO Profile Styles */
+.profile-container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* Header Styles */
+.profile-header {
+  background: #fff;
+  border-bottom: 1px solid #e8e8e8;
+  padding: 24px 0;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.header-main {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.profile-avatar {
+  background-color: #1890ff;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.header-info h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.header-meta {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-meta span {
+  color: #666;
+  font-size: 14px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Main Content */
+.profile-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Card Styles */
+.stats-card,
+.info-card,
+.focus-card,
+.form-card {
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03), 
+              0 1px 6px rgba(0, 0, 0, 0.03), 
+              0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+/* .form-card{
+  max-height: 400px;
+  overflow: auto;
+} */
+
+.stats-card .ant-card-head,
+.info-card .ant-card-head,
+.focus-card .ant-card-head,
+.form-card .ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 16px 20px;
+}
+
+.stats-card .ant-card-head-title,
+.info-card .ant-card-head-title,
+.focus-card .ant-card-head-title,
+.form-card .ant-card-head-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.stats-card .ant-card-body,
+.info-card .ant-card-body,
+.focus-card .ant-card-body,
+.form-card .ant-card-body {
+  padding: 20px;
+}
+
+/* Profile Completion */
+.completion-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.completion-text h3 {
+  margin: 16px 0 4px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.completion-text p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Impact Stats */
+.impact-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 6px;
+  border: 1px solid #f0f0f0;
+}
+
+.stat-icon {
+  font-size: 24px;
+  padding: 8px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.stat-icon.meals {
+  color: #ff4d4f;
+  background: #fff2f0;
+}
+
+.stat-icon.donations {
+  color: #1890ff;
+  background: #f0f7ff;
+}
+
+.stat-icon.volunteers {
+  color: #52c41a;
+  background: #f6ffed;
+}
+
+.stat-content {
+  flex: 1;
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  line-height: 1.2;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #666;
+  margin-top: 2px;
+}
+
+/* Organization Info */
+.info-card .ant-descriptions-item-label {
+  font-weight: 500;
+  color: #666;
+}
+
+.info-card .ant-descriptions-item-content {
+  color: #262626;
+  font-weight: 400;
+}
+
+/* Focus Areas */
+.focus-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.focus-tag {
+  margin: 0;
+  border-radius: 4px;
+  font-size: 12px;
+  padding: 2px 8px;
+}
+
+/* Form Styles */
+.form-header {
+  margin-bottom: 24px;
+}
+
+.form-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.form-header p {
+  margin: 8px 0 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.form-section {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.section-icon {
+  color: #1890ff;
+  font-size: 16px;
+}
+
+/* Form Items */
+.form-card .ant-form-item-label {
+  padding-bottom: 4px;
+}
+
+.form-card .ant-form-item-label > label {
+  font-weight: 500;
+  color: #262626;
+  font-size: 14px;
+}
+
+.form-card .ant-input,
+.form-card .ant-input-number,
+.form-card .ant-select-selector {
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  transition: all 0.2s;
+}
+
+.form-card .ant-input:focus,
+.form-card .ant-input-number:focus,
+.form-card .ant-select-focused .ant-select-selector {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.form-card .ant-input:hover,
+.form-card .ant-input-number:hover,
+.form-card .ant-select:hover .ant-select-selector {
+  border-color: #40a9ff;
+}
+
+.form-card .ant-input-affix-wrapper {
+  border-radius: 6px;
+}
+
+.form-card .ant-input-prefix {
+  color: #bfbfbf;
+  margin-right: 8px;
+}
+
+/* Loading State */
+.profile-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 16px;
+}
+
+.loading-text {
+  color: #666;
+  font-size: 16px;
+}
+
+/* Error/Welcome State */
+.profile-error-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+}
+
+.welcome-card {
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.welcome-content {
+  padding: 20px;
+}
+
+.welcome-avatar {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  background: #1890ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  color: #fff;
+}
+
+.welcome-content h1 {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.welcome-content p {
+  margin: 0 0 24px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.welcome-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 6px;
+  border: 1px solid #f0f0f0;
+  text-align: left;
+}
+
+.welcome-info .anticon {
+  color: #1890ff;
+  font-size: 16px;
+  margin-top: 2px;
+}
+
+.welcome-info p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.welcome-info p:first-child {
+  font-weight: 500;
+  color: #262626;
+  margin-bottom: 4px;
+}
+
+.welcome-info p:last-child {
+  color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  
+  .header-main {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+  
+  .header-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .header-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  
+  .profile-content {
+    padding: 16px;
+  }
+  
+  .impact-stats {
+    gap: 12px;
+  }
+  
+  .stat-item {
+    padding: 8px;
+  }
+  
+  .stat-icon {
+    font-size: 20px;
+    padding: 6px;
+  }
+  
+  .stat-value {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-content {
+    padding: 0 16px;
+  }
+  
+  .profile-content {
+    padding: 12px;
+  }
+  
+  .header-info h1 {
+    font-size: 20px;
+  }
+  
+  .form-header h2 {
+    font-size: 18px;
+  }
+  
+  .section-title {
+    font-size: 15px;
+  }
+}
+
+/* Custom Divider Styles */
+.form-card .ant-divider {
+  margin: 24px 0;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* Focus area tags responsive */
+@media (max-width: 768px) {
+  .focus-tags {
+    gap: 6px;
+  }
+  
+  .focus-tag {
+    font-size: 11px;
+    padding: 1px 6px;
+  }
+}
+
+/* Form help text */
+.form-card .ant-form-item-explain {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.form-card .ant-form-item-explain-error {
+  color: #ff4d4f;
+}
+
+.form-card .ant-form-item-explain-success {
+  color: #52c41a;
+}

@@ -1,0 +1,25 @@
+.text-type {
+  /* allow the underlying element (p, h1, div, etc.) to keep its default display
+     so block elements land on their own line */
+  white-space: pre-wrap;
+}
+
+.text-type__content {
+  display: inline;
+}
+
+.text-type__cursor {
+  margin-left: 0.25rem;
+  display: inline-block;
+  opacity: 1;
+}
+
+.text-type__cursor--hidden {
+  display: none;
+}
+
+/* small accessibility focus style if container is focusable */
+.text-type:focus {
+  outline: 2px solid rgba(24,144,255,0.12);
+  outline-offset: 3px;
+}

@@ -1,0 +1,822 @@
+/* Admin Dashboard Styles */
+.admin-dashboard {
+  padding: 24px;
+  background: #f5f5f5;
+  min-height: 100vh;
+}
+
+/* Loading and Error States */
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+}
+
+.error-container {
+  padding: 24px;
+}
+
+/* Header Section */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.dashboard-title {
+  margin-bottom: 8px !important;
+  color: #1890ff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Quick Stats Grid */
+.quick-stats-grid {
+  margin-bottom: 24px;
+}
+
+.quick-stat-card {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-left: 4px solid;
+  border-radius: 8px;
+}
+
+/* Card body padding moved from inline */
+.quick-stat-card .ant-card-body { padding: 16px; }
+.stat-card .ant-card-body { padding: 16px; }
+
+.quick-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* View Controls */
+.view-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Stat Cards */
+.stat-card {
+  border-radius: 8px;
+  border-left: 4px solid;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.stat-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Calendar Styles */
+.calendar-widget {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-calendar .ant-picker-calendar {
+  background: white;
+  border-radius: 8px;
+}
+
+.dashboard-calendar .ant-picker-calendar-header {
+  padding: 8px;
+}
+
+.dashboard-calendar .ant-picker-calendar .ant-picker-panel {
+  border: none;
+}
+
+/* Utilities */
+.flex-between-center { display: flex; justify-content: space-between; align-items: center; }
+.flex-between-start { display: flex; justify-content: space-between; align-items: flex-start; }
+.mb-24 { margin-bottom: 24px; }
+.mt-16 { margin-top: 16px; }
+.text-right { text-align: right; }
+.text-center { text-align: center; }
+.m-0 { margin: 0 !important; }
+.text-xs { font-size: 12px; }
+.spacer-24 { height: 24px; }
+.timeframe-select { width: 120px; }
+
+/* Calendar Cell Styles */
+.calendar-cell {
+  width: 100%;
+  height: 100%;
+  min-height: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  border: 1px solid;
+  margin: 1px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.calendar-cell:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.3);
+}
+
+.calendar-cell-count {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1890ff;
+}
+
+.calendar-cell-meals {
+  font-size: 10px;
+  color: #666;
+  margin-top: 2px;
+}
+
+.calendar-cell-minor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.calendar-cell-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #1890ff;
+  border-radius: 50%;
+}
+
+.calendar-header-compact { padding: 8px; text-align: center; }
+
+/* Full Calendar Modal */
+.calendar-modal .ant-modal-body {
+  padding: 0;
+}
+
+.calendar-modal .ant-modal { top: 20px; }
+
+.calendar-modal-header { padding: 0 8px; margin-bottom: 16px; }
+
+.full-calendar .ant-picker-calendar {
+  padding: 16px;
+}
+
+.full-calendar .ant-picker-calendar-full .ant-picker-panel {
+  background: white;
+}
+
+.full-calendar .ant-picker-cell {
+  padding: 4px;
+}
+
+.full-calendar .ant-picker-cell-in-view {
+  border: 1px solid #f0f0f0;
+}
+
+.full-calendar .ant-picker-cell-selected .calendar-cell {
+  box-shadow: 0 0 0 2px #1890ff;
+}
+
+/* Avatar Styles */
+.user-avatar {
+  background-color: #1890ff;
+}
+
+.ngo-avatar {
+  background-color: #52c41a;
+}
+
+/* Status Tags */
+.status-tag {
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Badges and icons */
+.badge-green .ant-badge-count { background-color: #52c41a; }
+.icon-gold { color: #faad14; }
+.top-badge--primary .ant-badge-count { background-color: #1890ff; }
+.top-badge--muted .ant-badge-count { background-color: #ccc; }
+
+/* Quick/stat cards dynamic colors */
+.quick-stat-card .ant-statistic-content-value { font-size: 28px; }
+.stat-card .ant-statistic-content-value { font-weight: bold; }
+
+.quick-stat-badge .ant-badge-count { box-shadow: 0 0 0 1px #fff; }
+
+/* Color classes (derived from hex) */
+.quick-stat-card.c-1890ff, .stat-card.c-1890ff { border-left-color: #1890ff !important; }
+.quick-stat-card.c-52c41a, .stat-card.c-52c41a { border-left-color: #52c41a !important; }
+.quick-stat-card.c-faad14, .stat-card.c-faad14 { border-left-color: #faad14 !important; }
+.quick-stat-card.c-f5222d, .stat-card.c-f5222d { border-left-color: #f5222d !important; }
+.quick-stat-card.c-389e0d, .stat-card.c-389e0d { border-left-color: #389e0d !important; }
+.quick-stat-card.c-722ed1, .stat-card.c-722ed1 { border-left-color: #722ed1 !important; }
+.quick-stat-card.c-13c2c2, .stat-card.c-13c2c2 { border-left-color: #13c2c2 !important; }
+
+.quick-stat-card.c-1890ff .ant-statistic-content-value, .stat-card.c-1890ff .ant-statistic-content-value { color: #1890ff; }
+.quick-stat-card.c-52c41a .ant-statistic-content-value, .stat-card.c-52c41a .ant-statistic-content-value { color: #52c41a; }
+.quick-stat-card.c-faad14 .ant-statistic-content-value, .stat-card.c-faad14 .ant-statistic-content-value { color: #faad14; }
+.quick-stat-card.c-f5222d .ant-statistic-content-value, .stat-card.c-f5222d .ant-statistic-content-value { color: #f5222d; }
+.quick-stat-card.c-389e0d .ant-statistic-content-value, .stat-card.c-389e0d .ant-statistic-content-value { color: #389e0d; }
+.quick-stat-card.c-722ed1 .ant-statistic-content-value, .stat-card.c-722ed1 .ant-statistic-content-value { color: #722ed1; }
+.quick-stat-card.c-13c2c2 .ant-statistic-content-value, .stat-card.c-13c2c2 .ant-statistic-content-value { color: #13c2c2; }
+
+.stat-card.c-1890ff .stat-prefix { color: #1890ff; }
+.stat-card.c-52c41a .stat-prefix { color: #52c41a; }
+.stat-card.c-faad14 .stat-prefix { color: #faad14; }
+.stat-card.c-f5222d .stat-prefix { color: #f5222d; }
+.stat-card.c-389e0d .stat-prefix { color: #389e0d; }
+.stat-card.c-722ed1 .stat-prefix { color: #722ed1; }
+.stat-card.c-13c2c2 .stat-prefix { color: #13c2c2; }
+
+.quick-stat-badge.c-1890ff .ant-badge-count { background-color: #1890ff; }
+.quick-stat-badge.c-52c41a .ant-badge-count { background-color: #52c41a; }
+.quick-stat-badge.c-faad14 .ant-badge-count { background-color: #faad14; }
+.quick-stat-badge.c-f5222d .ant-badge-count { background-color: #f5222d; }
+.quick-stat-badge.c-389e0d .ant-badge-count { background-color: #389e0d; }
+.quick-stat-badge.c-722ed1 .ant-badge-count { background-color: #722ed1; }
+.quick-stat-badge.c-13c2c2 .ant-badge-count { background-color: #13c2c2; }
+
+/* Empty state */
+.empty-state { text-align: center; padding: 20px; }
+.empty-icon { font-size: 48px; color: #ddd; margin-bottom: 16px; }
+
+/* Float button group positioning */
+.float-btn-group { right: 24px; }
+
+/* Table Styles */
+.ant-table-thead > tr > th {
+  background-color: #fafafa;
+  font-weight: 600;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background-color: #f5f5f5 !important;
+}
+
+/* Card Enhancements */
+.ant-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.ant-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+  border-radius: 8px 8px 0 0;
+}
+
+.ant-card-head-title {
+  font-weight: 600;
+}
+
+/* Tabs Enhancement */
+.ant-tabs-card > .ant-tabs-nav .ant-tabs-tab {
+  border-radius: 8px 8px 0 0;
+  border-bottom: none;
+  margin-right: 4px;
+}
+
+.ant-tabs-card > .ant-tabs-nav .ant-tabs-tab-active {
+  background: #1890ff;
+  border-color: #1890ff;
+}
+
+.ant-tabs-card > .ant-tabs-nav .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: white;
+}
+
+.ant-tabs-content-holder {
+  background: white;
+  border-radius: 0 0 8px 8px;
+  padding: 16px;
+}
+
+/* Button Enhancements */
+.ant-btn {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.ant-btn-primary {
+  box-shadow: 0 2px 4px rgba(24, 144, 255, 0.2);
+}
+
+.ant-btn-primary:hover {
+  box-shadow: 0 4px 8px rgba(24, 144, 255, 0.3);
+}
+
+/* Badge Styles */
+.ant-badge-count {
+  box-shadow: 0 0 0 1px #fff;
+}
+
+/* Progress Bar */
+.ant-progress-line {
+  margin-top: 8px;
+}
+
+/* List Styles */
+.ant-list-item {
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.ant-list-item:last-child {
+  border-bottom: none;
+}
+
+/* Modal Enhancements */
+.ant-modal {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.ant-modal-header {
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.ant-modal-footer {
+  border-top: 1px solid #f0f0f0;
+  padding: 16px 24px;
+}
+
+/* Form Enhancements */
+.ant-form-item-label > label {
+  font-weight: 500;
+}
+
+.ant-input, .ant-select-selector, .ant-picker {
+  border-radius: 6px;
+}
+
+/* Export Dropdown */
+.export-dropdown {
+  background: #52c41a;
+  border-color: #52c41a;
+  color: white;
+}
+
+.export-dropdown:hover {
+  background: #73d13d;
+  border-color: #73d13d;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 16px;
+  }
+  
+  .dashboard-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .view-controls {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+  
+  .calendar-modal .ant-modal-body {
+    padding: 16px;
+  }
+  
+  .calendar-modal .ant-row {
+    flex-direction: column;
+  }
+  
+  .calendar-modal .ant-col-16,
+  .calendar-modal .ant-col-8 {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .quick-stats-grid .ant-col {
+    margin-bottom: 8px;
+  }
+  
+  .stats-grid .ant-col {
+    margin-bottom: 16px;
+  }
+  
+  .ant-table-thead > tr > th,
+  .ant-table-tbody > tr > td {
+    padding: 8px;
+  }
+}
+
+/* Animation for refresh */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.refreshing {
+  animation: spin 1s linear infinite;
+}
+
+/* Custom scrollbar */
+.admin-dashboard ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.admin-dashboard ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.admin-dashboard ::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.admin-dashboard ::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Print Styles */
+@media print {
+  .admin-dashboard {
+    background: white;
+    padding: 0;
+  }
+  
+  .ant-btn,
+  .view-controls,
+  .float-btn-group {
+    display: none !important;
+  }
+  
+  .ant-card {
+    box-shadow: none !important;
+    border: 1px solid #ddd !important;
+  }
+}
+
+/* Dark mode support removed for admin dashboard — force light theme */
+/* The OS/browser dark mode rules were producing a black dashboard in some environments.
+   Below are explicit overrides to keep the admin dashboard light (white background,
+   dark text and light cards). These use !important to ensure they win over any
+   user-agent or system dark-mode rules that may be applied elsewhere. */
+
+/* Force light theme for admin dashboard */
+.admin-dashboard {
+  background: #ffffff !important;
+  color: rgba(0, 0, 0, 0.85) !important;
+}
+
+.admin-dashboard .ant-card {
+  background: #ffffff !important;
+  border-color: #f0f0f0 !important;
+  color: inherit !important;
+}
+
+.admin-dashboard .ant-table-thead > tr > th {
+  background-color: #fafafa !important;
+  color: rgba(0, 0, 0, 0.85) !important;
+}
+
+.admin-dashboard .ant-table-tbody > tr > td {
+  background: #ffffff !important;
+  border-color: #f0f0f0 !important;
+  color: rgba(0, 0, 0, 0.85) !important;
+}
+
+.admin-dashboard ::-webkit-scrollbar-track {
+  background: #f1f1f1 !important;
+}
+
+.admin-dashboard ::-webkit-scrollbar-thumb {
+  background: #c1c1c1 !important;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .calendar-cell {
+    border-width: 2px;
+  }
+  
+  .ant-card {
+    border-width: 2px;
+  }
+  
+  .ant-btn {
+    border-width: 2px;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .ant-card,
+  .quick-stat-card,
+  .calendar-cell,
+  .ant-btn {
+    transition: none;
+  }
+  
+  .refreshing {
+    animation: none;
+  }
+}
+
+/* Focus styles for accessibility */
+.ant-btn:focus-visible,
+.ant-select-selector:focus-visible,
+.ant-input:focus-visible {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+}
+
+/* Calendar specific responsive styles */
+@media (max-width: 1200px) {
+  .calendar-cell-count {
+    font-size: 14px;
+  }
+  
+  .calendar-cell-meals {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 992px) {
+  .calendar-cell {
+    min-height: 50px;
+  }
+  
+  .calendar-cell-count {
+    font-size: 12px;
+  }
+  
+  .calendar-cell-meals {
+    display: none;
+  }
+}
+
+/* Enhanced calendar cell for different intensity levels */
+.calendar-cell-intensity-1 { background-color: rgba(24, 144, 255, 0.1); border-color: rgba(24, 144, 255, 0.3); }
+.calendar-cell-intensity-2 { background-color: rgba(24, 144, 255, 0.2); border-color: rgba(24, 144, 255, 0.5); }
+.calendar-cell-intensity-3 { background-color: rgba(24, 144, 255, 0.3); border-color: rgba(24, 144, 255, 0.7); }
+.calendar-cell-intensity-4 { background-color: rgba(24, 144, 255, 0.4); border-color: rgba(24, 144, 255, 0.9); }
+.calendar-cell-intensity-5 { background-color: rgba(24, 144, 255, 0.5); border-color: rgba(24, 144, 255, 1); }
+
+/* Legend for calendar */
+.calendar-legend {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+  padding: 8px;
+  background: #fafafa;
+  border-radius: 6px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  border: 1px solid;
+}
+
+/* Custom calendar header */
+.custom-calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  margin-bottom: 16px;
+}
+
+.custom-calendar-header .ant-typography {
+  margin: 0;
+}
+
+/* Enhanced statistics display */
+.statistic-enhanced .ant-statistic-content {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.statistic-enhanced .ant-statistic-content-value {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.statistic-enhanced .ant-statistic-content-prefix {
+  font-size: 20px;
+}
+
+/* Trend indicators */
+.trend-up {
+  color: #52c41a;
+}
+
+.trend-down {
+  color: #f5222d;
+}
+
+.trend-neutral {
+  color: #faad14;
+}
+
+/* Loading skeleton */
+.skeleton-loader {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Custom tooltips */
+.custom-tooltip .ant-tooltip-inner {
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+/* Notification badges */
+.notification-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  z-index: 1;
+}
+
+/* Export button group */
+.export-button-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Data quality indicators */
+.data-quality-excellent { color: #52c41a; }
+.data-quality-good { color: #1890ff; }
+.data-quality-fair { color: #faad14; }
+.data-quality-poor { color: #f5222d; }
+
+/* Time frame selector enhancements */
+.time-frame-selector .ant-segmented-item {
+  border-radius: 6px;
+}
+
+.time-frame-selector .ant-segmented-item-selected {
+  background: #1890ff;
+  color: white;
+}
+
+/* Real-time indicator */
+.real-time-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  background: #52c41a;
+  color: white;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.real-time-indicator::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+/* Mobile optimizations */
+.mobile-optimized .ant-table-content {
+  overflow-x: auto;
+}
+
+.mobile-optimized .ant-table-thead > tr > th,
+.mobile-optimized .ant-table-tbody > tr > td {
+  white-space: nowrap;
+}
+
+/* Print optimization */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .page-break {
+    page-break-before: always;
+  }
+  
+  .ant-table {
+    break-inside: avoid;
+  }
+}
+
+/* Accessibility improvements */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* High DPI screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .calendar-cell {
+    border-width: 0.5px;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .quick-stat-card:hover {
+    transform: none;
+  }
+  
+  .stat-card:hover {
+    transform: none;
+  }
+  
+  .calendar-cell:hover {
+    transform: none;
+  }
+  
+  .ant-btn {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Performance optimizations */
+.will-change-transform {
+  will-change: transform;
+}
+
+/* Reduced animations for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

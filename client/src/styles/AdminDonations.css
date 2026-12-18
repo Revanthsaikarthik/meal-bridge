@@ -1,0 +1,43 @@
+/* Admin Donations page styles */
+
+/* Page layout */
+.admin-donations {
+	padding: 16px 0;
+}
+
+.admin-donations-title {
+	margin: 0 0 4px 0;
+	font-size: 24px;
+	font-weight: 600;
+}
+
+.admin-donations-subtitle {
+	margin: 0 0 16px 0;
+	color: #666;
+}
+
+.filters-card {
+	margin-bottom: 16px;
+}
+
+/* Utilities (kept generic on purpose so they work inside AntD Modals/Portals too) */
+.font-semibold { font-weight: 600; }
+.text-xs { font-size: 12px; line-height: 1.4; }
+.text-sm { font-size: 14px; line-height: 1.5; }
+.muted { color: #666; }
+.mt-6 { margin-top: 6px; }
+.mb-8 { margin-bottom: 8px; }
+.w-100 { width: 100%; }
+.text-right { text-align: right; }
+
+/* Center helpers for loading/empty states */
+.empty-center-40,
+.center-60 {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.empty-center-40 { padding: 40px; }
+.center-60 { padding: 60px; }
+

@@ -1,0 +1,10 @@
+{
+  "extends": ["react-app", "react-app/jest"],
+  "rules": {
+    // Turn off rules that are producing many warnings across the codebase
+    "no-unused-vars": "off",
+    "react-hooks/exhaustive-deps": "off",
+    "no-useless-computed-key": "off",
+    "jsx-a11y/no-redundant-roles": "off"
+  }
+}

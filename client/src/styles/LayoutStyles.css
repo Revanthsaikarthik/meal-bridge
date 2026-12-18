@@ -1,0 +1,1009 @@
+/* Layout Styles */
+.main {
+  min-height: 100vh;
+  background-color: #ffffff; 
+}
+
+/* Pixel / 8-bit style font for logo */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Typing Animation Styles */
+.blinking-cursor {
+  animation: blink 1s infinite;
+  color: inherit;
+  font-weight: inherit;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0;
+  }
+}
+
+/* Typing animation keyframes */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes deleting {
+  from { width: 100% }
+  to { width: 0 }
+}
+
+/* Typewriter effect container */
+.typewriter-container {
+  display: inline-block;
+  position: relative;
+}
+
+.typewriter-text {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid transparent;
+  animation: typing 2s steps(20, end), blink-caret 0.75s step-end infinite;
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: currentColor; }
+}
+
+/* Loop typing animation */
+.loop-typing {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: 
+    loop-typing 3s steps(11, end) infinite,
+    blink-caret 0.75s step-end infinite;
+}
+
+@keyframes loop-typing {
+  0%, 25% {
+    width: 0;
+  }
+  50%, 75% {
+    width: 100%;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+/* Prevent background scroll when mobile drawer is open */
+.no-scroll {
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Skip link for keyboard users */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+  width: auto;
+  height: auto;
+  background: #fff;
+  color: #1890ff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  z-index: 2000;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Enhanced Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  height: 70px;
+  background: #fff;
+  border-bottom: 1px solid #e8e8e8;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-scrolled {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-center {
+  /* Center nav absolutely so changes in the left (logo) width
+     won't shift the menu. Keeps the menu visually centered
+     regardless of logo typing animation width changes. */
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* width auto so it only takes required space; pointer-events
+     remain normal so links are clickable. */
+  width: auto;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Logo Styles */
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.logo:hover {
+  transform: translateY(-1px);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-circle {
+  /* increased size and made transparent so only the logo image shows (no border/background/shadow) */
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transition: transform 0.25s ease;
+}
+
+.logo:hover .logo-circle {
+  transform: scale(1.03);
+}
+
+.logo-image {
+  /* make the image fill the circle area */
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.logo-text {
+  /* Pixel / 8-bit look using Google 'Press Start 2P' */
+  font-family: 'Press Start 2P', 'Courier New', monospace;
+  font-size: 20px;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #667eea;
+  background: none;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-fill-color: initial;
+
+  /* subtle blocky shadow to make letters feel like physical pixels */
+  text-shadow:
+    0 1px 0 rgba(0,0,0,0.55),
+    1px 0 0 rgba(0,0,0,0.55);
+  
+  /* Make logo text static (no typing or caret) */
+  overflow: visible;
+  white-space: nowrap; /* keep brand on one line */
+  animation: none;
+  border-right: none;
+}
+
+/* Alternative typing animation for different speeds */
+.logo-text.fast-typing {
+  animation: 
+    loop-typing 2s steps(11, end) infinite,
+    blink-caret 0.5s step-end infinite;
+}
+
+.logo-text.slow-typing {
+  animation: 
+    loop-typing 6s steps(11, end) infinite,
+    blink-caret 1s step-end infinite;
+}
+
+/* Homepage hero styles moved from inline into central stylesheet */
+.homepage-hero {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 20px;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.homepage-hero-title {
+  font-size: clamp(28px, 6vw, 48px);
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* primary subtitle */
+.home-typing-subtitle--lead {
+  font-size: clamp(16px, 3vw, 20px);
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+/* smaller subtitle */
+.home-typing-subtitle--small {
+  font-size: clamp(14px, 2.5vw, 16px);
+  opacity: 0.8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* keep small cursor spacing for headings */
+.home-typing .text-type__cursor,
+.home-typing-subtitle .text-type__cursor {
+  margin-left: 0.5rem;
+}
+
+/* Menu Styles */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fafafa;
+  padding: 4px;
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  text-decoration: none;
+  color: #666;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.menu-item:hover {
+  color: #1890ff;
+  background: rgba(24, 144, 255, 0.05);
+  transform: translateY(-1px);
+}
+
+.menu-item.active {
+  color: #1890ff;
+  background: rgba(24, 144, 255, 0.1);
+  font-weight: 600;
+}
+
+.active-indicator {
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 4px;
+  background: #1890ff;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.menu-item.active .active-indicator {
+  opacity: 1;
+}
+
+.menu-item i {
+  font-size: 16px;
+  transition: transform 0.2s ease;
+}
+
+.menu-item:hover i {
+  transform: scale(1.1);
+}
+
+.menu-text {
+  white-space: nowrap;
+}
+
+/* Quick Actions */
+.navbar-quick-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 16px;
+}
+
+.quick-action-btn {
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.quick-action-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Notification Button - Positioned left of profile */
+.notifications-btn {
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  order: 1; /* Ensures notification comes before profile */
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; /* Don't shrink the button */
+}
+
+.notifications-btn:hover {
+  background: rgba(24, 144, 255, 0.05);
+  transform: scale(1.05);
+}
+
+.notifications-btn.has-notifications {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 77, 79, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(255, 77, 79, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 77, 79, 0);
+  }
+}
+
+.notification-icon {
+  font-size: 20px; /* moved from inline style in Layout.jsx */
+  color: #666;
+  transition: color 0.3s ease;
+}
+
+.notifications-btn:hover .notification-icon {
+  color: #1890ff;
+}
+
+/* Legacy notification-badge class (if still used elsewhere) */
+.notification-badge {
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  order: 1; /* Ensures notification comes before profile */
+}
+
+.notification-badge:hover {
+  background: rgba(24, 144, 255, 0.05);
+  transform: scale(1.05);
+}
+
+.notification-badge.has-notifications {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 77, 79, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(255, 77, 79, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 77, 79, 0);
+  }
+}
+
+.notification-icon {
+  font-size: 20px; /* moved from inline style in Layout.jsx */
+  color: #666;
+  transition: color 0.3s ease;
+}
+
+.notification-badge:hover .notification-icon {
+  color: #1890ff;
+}
+
+/* User Profile - Positioned right of notification */
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Reduced from 12px */
+  padding: 6px 10px; /* Reduced from 8px 12px */
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  order: 2; /* Ensures profile comes after notification */
+}
+
+.user-profile:hover {
+  background: rgba(24, 144, 255, 0.05);
+  border-color: rgba(24, 144, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.user-avatar {
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-profile:hover .user-avatar {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 140px; /* Reduced from 200px for more compact display */
+  overflow: hidden; /* Hide overflow */
+}
+
+.user-name {
+  font-weight: 600;
+  color: #262626;
+  font-size: 13px; /* Reduced from 14px */
+  line-height: 1.2;
+  white-space: nowrap; /* Keep name on one line */
+  overflow: hidden; /* Hide overflow */
+  text-overflow: ellipsis; /* Add ... for long names */
+  max-width: 100%; /* Use full available width */
+}
+
+.user-role {
+  font-size: 11px; /* Reduced from 12px */
+  color: #1890ff;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap; /* Keep role on one line */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #666;
+  order: 0; /* Ensures menu button comes first */
+}
+
+.mobile-menu-btn:hover {
+  background: rgba(24, 144, 255, 0.05);
+  color: #1890ff;
+  transform: scale(1.05);
+}
+
+/* Enhanced Mobile Drawer */
+.mobile-drawer .ant-drawer-header {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+.mobile-drawer .ant-drawer-title {
+  font-weight: 600;
+}
+
+.drawer-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.user-welcome {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-welcome span:first-child {
+  font-weight: 600;
+  color: #262626;
+  font-size: 16px;
+}
+
+.user-role-mobile {
+  font-size: 12px;
+  color: #1890ff;
+  font-weight: 500;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+/* Remove Drawer body padding via CSS instead of JSX styles prop */
+.mobile-drawer .ant-drawer-body {
+  padding: 0;
+}
+
+.mobile-quick-actions {
+  padding: 16px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mobile-action-btn {
+  border-radius: 8px;
+  height: 40px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.mobile-action-btn:hover {
+  transform: translateY(-1px);
+}
+
+.mobile-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 1px solid #fafafa;
+  position: relative;
+  color: #666;
+  font-weight: 500;
+}
+
+/* Reward points chip next to user name */
+.user-top-row {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* Reduced from 8px */
+  width: 100%; /* Use full available width */
+  min-width: 0; /* Allow flex item to shrink */
+}
+
+.user-points {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px; /* Reduced from 6px */
+  background: rgba(255, 250, 205, 0.9);
+  color: #d48806;
+  padding: 3px 6px; /* Reduced from 4px 8px */
+  border-radius: 999px;
+  font-size: 11px; /* Reduced from 12px */
+  font-weight: 600;
+  border: 1px solid rgba(217, 162, 29, 0.12);
+  flex-shrink: 0; /* Don't shrink the points badge */
+}
+
+.user-points .points-value {
+  font-size: 13px !important; /* Reduced from 15px */
+  margin-left: 2px; /* Reduced from 4px */
+}
+
+/* Clickable/focus styles for accessibility */
+.user-points[role="button"] {
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.user-points[role="button"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(13, 71, 161, 0.06);
+}
+
+.user-points[role="button"]:focus {
+  outline: 3px solid rgba(24, 144, 255, 0.12);
+  outline-offset: 3px;
+}
+
+/* Mobile drawer user header */
+.mobile-drawer-user {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+}
+
+.mobile-user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative; /* For absolute positioning of notification btn */
+}
+
+.mobile-notifications-btn {
+  background: transparent;
+  border: none;
+  padding: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  color: #666;
+  flex-shrink: 0; /* Don't shrink the button */
+}
+
+.mobile-notifications-btn:hover {
+  background: rgba(24, 144, 255, 0.05);
+  color: #1890ff;
+}
+
+.mobile-user-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* Allow flex item to shrink below content size */
+  overflow: hidden; /* Hide overflow */
+}
+
+.mobile-user-name {
+  font-weight: 700;
+  color: #262626;
+  white-space: nowrap; /* Keep name on one line */
+  overflow: hidden; /* Hide overflow */
+  text-overflow: ellipsis; /* Add ... for long names */
+}
+
+.mobile-user-role {
+  color: #1890ff;
+  font-size: 12px;
+}
+
+.mobile-user-points {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(90deg, rgba(255,243,205,1), rgba(255,250,240,1));
+  color: #ad6800;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  border: 1px solid rgba(217, 162, 29, 0.12);
+  cursor: pointer;
+}
+.mobile-user-points .points-value {
+  font-size: 10px !important;
+}
+
+.mobile-user-points:focus {
+  outline: 3px solid rgba(24, 144, 255, 0.12);
+  outline-offset: 2px;
+}
+
+/* Hide desktop points chip on very small widths to avoid overlap */
+@media (max-width: 520px) {
+  .user-points { display: none; }
+}
+
+.mobile-menu-item:hover {
+  background: rgba(24, 144, 255, 0.05);
+  color: #1890ff;
+  padding-left: 24px;
+}
+
+.mobile-menu-item.active {
+  background: rgba(24, 144, 255, 0.1);
+  color: #1890ff;
+  font-weight: 600;
+}
+
+.mobile-menu-icon {
+  width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-menu-icon i {
+  font-size: 16px;
+}
+
+.mobile-menu-text {
+  flex: 1;
+  font-size: 14px;
+}
+
+.mobile-active-indicator {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 20px;
+  background: #1890ff;
+  border-radius: 0 2px 2px 0;
+}
+
+.mobile-help-section {
+  margin-top: auto;
+  border-top: 1px solid #f0f0f0;
+}
+
+.help-item {
+  color: #8c8c8c;
+}
+
+.help-item:hover {
+  color: #1890ff;
+}
+
+/* Content Area */
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.body {
+  flex: 1;
+  padding: 0;
+  min-height: calc(100vh - 70px);
+}
+
+/* Enhanced Dropdown Styles */
+.user-dropdown-overlay .ant-dropdown-menu {
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  border: 1px solid #f0f0f0;
+  padding: 8px;
+}
+
+.user-dropdown-overlay .ant-dropdown-menu-item {
+  border-radius: 6px;
+  margin: 2px 0;
+  padding: 8px 12px;
+  transition: all 0.3s ease;
+}
+
+.user-dropdown-overlay .ant-dropdown-menu-item:hover {
+  background: rgba(24, 144, 255, 0.08);
+  transform: translateX(2px);
+}
+
+.user-dropdown-overlay .ant-dropdown-menu-item-divider {
+  margin: 4px 0;
+}
+
+/* Loading States */
+.navbar-loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Responsive Design */
+@media (max-width: 1199px) {
+  .navbar-center {
+    display: none;
+  }
+  
+  .navbar-quick-actions {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 16px;
+    height: 60px;
+  }
+  
+  .logo-text {
+    font-size: 18px;
+  }
+  
+  .logo-circle {
+    width: 56px;
+    height: 56px;
+  }
+  
+  .logo-image {
+    width: 48px;
+    height: 48px;
+  }
+  
+  .navbar-right {
+    gap: 12px;
+  }
+  
+  .user-info {
+    display: none;
+  }
+  
+  .user-profile {
+    padding: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 12px;
+  }
+  
+  .logo-text {
+    font-size: 16px;
+  }
+  
+  .logo-circle {
+    width: 48px;
+    height: 48px;
+  }
+  
+  .mobile-drawer .ant-drawer-content-wrapper {
+    width: 280px !important;
+  }
+}
+
+/* Mobile refinements: place the hamburger on the left and reduce its visual weight */
+@media (max-width: 520px) {
+  /* Make room on the left for the absolute-positioned mobile button */
+  .navbar {
+    padding-left: 64px; /* leave space so logo/text won't be overlapped */
+  }
+
+  .mobile-menu-btn {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 6px;
+    min-width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.95);
+    border: 1px solid rgba(0,0,0,0.06);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    color: #333;
+    z-index: 1100;
+  }
+
+  /* Make the logo text and circle slightly smaller on narrow phones */
+  .logo-text {
+    font-size: 16px;
+  }
+
+  .logo-circle {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* Animation Classes */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Focus States for Accessibility */
+.menu-item:focus,
+.mobile-menu-btn:focus,
+.notification-badge:focus,
+.user-profile:focus {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  .navbar {
+    border-bottom: 2px solid #000;
+  }
+  
+  .menu-item.active {
+    background: #000;
+    color: #fff;
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .navbar,
+  .menu-item,
+  .user-profile,
+  .notification-badge,
+  .mobile-menu-item {
+    transition: none;
+  }
+  
+  .logo:hover .logo-circle,
+  .menu-item:hover i,
+  .user-profile:hover .user-avatar {
+    transform: none;
+  }
+  
+  /* Disable typing animations for reduced motion */
+  .logo-text,
+  .loop-typing,
+  .typewriter-text {
+    animation: none;
+    overflow: visible;
+    white-space: normal;
+    border-right: none;
+  }
+}

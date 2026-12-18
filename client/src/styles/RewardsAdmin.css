@@ -1,0 +1,189 @@
+/* Preview Card Styles */
+.rewards-admin-preview-card {
+  margin-bottom: 16px;
+}
+.rewards-admin-preview-wrapper {
+  max-width: 400px;
+  margin: 0 auto;
+}
+.rewards-admin-preview-image-wrapper {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.rewards-admin-preview-image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #f0f0f0;
+  display: block;
+  margin: 0 auto;
+}
+.rewards-admin-preview-image-empty {
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rewards-admin-preview-icon {
+  font-size: 48px;
+  color: #999;
+}
+
+/* Step Content Styles */
+.rewards-admin-step-content {
+  padding: 20px 0;
+}
+.rewards-admin-step-alert {
+  margin-bottom: 16px;
+}
+.rewards-admin-step-select {
+  width: 100%;
+}
+.rewards-admin-step-input {
+  width: 100%;
+}
+.rewards-admin-step-rarity {
+  margin-top: 8px;
+}
+.rewards-admin-step-rarity-tier {
+  margin-left: 8px;
+  color: #666;
+  font-size: 12px;
+}
+.rewards-admin-step-stock {
+  margin-top: 8px;
+}
+.rewards-admin-step-upload {
+  width: 100%;
+}
+.rewards-admin-step-upload-btn {
+  text-align: center;
+}
+.rewards-admin-step-upload-label {
+  margin-top: 8px;
+}
+.rewards-admin-step-upload-desc {
+  color: #666;
+  font-size: 12px;
+  margin-top: 8px;
+}
+.rewards-admin-step-switch-group {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+}
+.rewards-admin-step-switch-label {
+  margin-left: 8px;
+}
+
+/* Modal & Header Styles */
+.rewards-admin-title {
+  font-size: 2rem;
+}
+.rewards-admin-create-btn {
+  font-weight: 500;
+}
+.rewards-admin-stats-row {
+  margin-bottom: 20px;
+}
+.rewards-admin-modal-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rewards-admin-modal-step {
+  margin-left: 8px;
+}
+.rewards-admin-modal-actions {
+  margin-top: 24px;
+}
+.rewards-admin-modal-stats-row {
+  margin-bottom: 0;
+}
+
+/* Filters */
+.rewards-admin-filters {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.rewards-admin-filter-group {
+  display: flex;
+  flex-direction: column;
+}
+.rewards-admin-filter-label {
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+.rewards-admin-filter-search {
+  width: 250px;
+}
+.rewards-admin-filter-select {
+  width: 150px;
+}
+.rewards-admin-clear-filters-btn {
+  font-weight: 500;
+}
+
+/* List Styles */
+.rewards-admin-list-avatar-empty {
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rewards-admin-list-avatar-icon {
+  font-size: 24px;
+  color: #999;
+}
+.rewards-admin-list-created {
+  margin-left: 8px;
+}
+/* RewardsAdmin.css */
+
+/* Example styles for RewardsAdmin page. Add more as needed. */
+
+.rewards-admin-container {
+  padding: 24px;
+}
+
+.rewards-admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.rewards-admin-modal {
+  width: 900px;
+}
+
+.rewards-admin-steps {
+  margin-bottom: 24px;
+}
+
+.rewards-admin-card {
+  margin-bottom: 20px;
+}
+
+.rewards-admin-list-avatar {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.rewards-admin-list-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rewards-admin-list-description {
+  margin-top: 8px;
+  color: #999;
+}
+
+/* Add more styles as needed for modal, form, buttons, etc. */

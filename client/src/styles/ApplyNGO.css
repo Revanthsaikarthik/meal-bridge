@@ -1,0 +1,492 @@
+/* Enhanced Apply NGO Page Styles */
+.apply-ngo-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2rem 0;
+  position: relative;
+}
+
+.apply-ngo-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 2rem;
+  padding: 0 1rem;
+}
+
+.apply-ngo-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.apply-ngo-header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.apply-ngo-form-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Progress Section */
+.progress-section {
+  padding: 2rem 2rem 1rem;
+  background: linear-gradient(135deg, #f8f9ff 0%, #f0f2ff 100%);
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.progress-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.progress-header span {
+  font-weight: 600;
+  color: #667eea;
+  font-size: 1rem;
+}
+
+/* Steps Component */
+.form-steps {
+  margin-top: 1.5rem;
+}
+
+.form-steps .ant-steps-item-title {
+  font-weight: 500;
+}
+
+.form-steps .ant-steps-item-process .ant-steps-item-icon {
+  background: #667eea;
+  border-color: #667eea;
+}
+
+.apply-ngo-form {
+  padding: 2rem;
+}
+
+/* Form Sections */
+.form-section {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #f0f0f0;
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.form-section:last-child {
+  border-bottom: none;
+}
+
+.form-section h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Form Layout */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Enhanced Input Styles */
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 0.875rem;
+  border: 2px solid #e8e8e8;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  background: #fff;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  transform: translateY(-1px);
+}
+
+.form-group input:hover,
+.form-group textarea:hover,
+.form-group select:hover {
+  border-color: #c8d1d9;
+}
+
+.form-group input.error,
+.form-group textarea.error,
+.form-group select.error {
+  border-color: #ff4d4f;
+  box-shadow: 0 0 0 3px rgba(255, 77, 79, 0.1);
+}
+
+.error-text {
+  color: #ff4d4f;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  display: block;
+  font-weight: 500;
+}
+
+/* Enhanced Focus Areas */
+.focus-areas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 0.75rem;
+  border: 2px solid #f0f0f0;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+.checkbox-label:hover {
+  background: #f0f2ff;
+  border-color: #667eea;
+  transform: translateY(-2px);
+}
+
+.checkbox-label input:checked + .checkmark {
+  background: #667eea;
+  border-color: #667eea;
+}
+
+.selected-count {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: #666;
+  font-weight: 500;
+}
+
+/* Character Count */
+.character-count {
+  text-align: right;
+  font-size: 0.875rem;
+  color: #666;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+/* Terms and Conditions */
+.terms-acceptance {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.terms-preview {
+  background: #f8f9ff;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.terms-preview ul {
+  margin: 0.5rem 0 0 1rem;
+  color: #555;
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.form-actions .ant-btn {
+  border-radius: 10px;
+  height: 48px;
+  font-weight: 600;
+  min-width: 120px;
+}
+
+/* Form Footer */
+.form-footer {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.form-footer p {
+  margin: 0.5rem 0;
+}
+
+/* Success Animation */
+.success-animation-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+.success-animation {
+  background: white;
+  padding: 3rem;
+  border-radius: 20px;
+  text-align: center;
+  animation: scaleIn 0.5s ease;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.success-animation h2 {
+  color: #52c41a;
+  margin: 1rem 0 0.5rem;
+}
+
+.success-animation p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Application Status Enhancements */
+.application-status-section {
+  max-width: 800px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.reapply-section,
+.review-process-info {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid;
+}
+
+.reapply-section {
+  background-color: #fff2f0;
+  border-left-color: #ff4d4f;
+}
+
+.review-process-info {
+  background-color: #e6f7ff;
+  border-left-color: #1890ff;
+}
+
+/* Terms Modal Enhancements */
+.terms-modal-content .term-item {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #f8f9ff;
+  border-radius: 8px;
+  border-left: 4px solid #1890ff;
+}
+
+.term-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.term-icon {
+  color: #1890ff;
+  font-size: 1.2rem;
+}
+
+.acknowledgement-box {
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.acknowledgement-box h4 {
+  color: #389e0d;
+  margin-bottom: 0.5rem;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Loading States */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .apply-ngo-container {
+    padding: 1rem 0;
+  }
+  
+  .apply-ngo-form-container {
+    margin: 1rem;
+    border-radius: 15px;
+  }
+  
+  .apply-ngo-form {
+    padding: 1.5rem;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .focus-areas-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .apply-ngo-header h1 {
+    font-size: 2rem;
+  }
+  
+  .progress-section {
+    padding: 1.5rem 1.5rem 1rem;
+  }
+  
+  .form-steps .ant-steps-horizontal {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .apply-ngo-header h1 {
+    font-size: 1.75rem;
+  }
+  
+  .apply-ngo-header p {
+    font-size: 1rem;
+  }
+  
+  .form-section h3 {
+    font-size: 1.1rem;
+  }
+  
+  .success-animation {
+    margin: 1rem;
+    padding: 2rem 1.5rem;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .apply-ngo-container {
+    background: white !important;
+  }
+  
+  .apply-ngo-form-container {
+    box-shadow: none !important;
+    border: 1px solid #ddd !important;
+  }
+  
+  .form-actions {
+    display: none !important;
+  }
+}
+
+/* Custom Scrollbar */
+.apply-ngo-form-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.apply-ngo-form-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.apply-ngo-form-container::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.apply-ngo-form-container::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
